@@ -2,7 +2,7 @@
 
 I'm a Data Science and Engineering student at the University of Connecticut. Right now I'm focused on AI agents and orchestration: getting several AI tools to work together in a loop that is tested, reviewed, and safe to trust. I also just like building software. I previously interned in data analytics at Spectrum.
 
-### What I'm Working On
+### Now
 
 - [Botkit](https://github.com/kenecu1/botkit) is my main project, a Python orchestrator where Claude builds a ticket, tests run, ChatGPT reviews the change, and I approve every commit. It also runs an experiment on how many bugs an AI reviewer catches that tests miss.
 - [Job orchestration on Kubernetes](https://github.com/uconn-cse-sdp-2027-team13) runs queued jobs as containers (Synchrony senior design)
