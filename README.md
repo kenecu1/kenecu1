@@ -5,6 +5,7 @@ I'm a Data Science and Engineering student at the University of Connecticut. Rig
 ### Now
 
 - [Botkit](https://github.com/kenecu1/botkit) is my main project, a Python orchestrator where Claude builds a ticket, tests run, ChatGPT reviews the change, and I approve every commit. It also runs an experiment on how many bugs an AI reviewer catches that tests miss.
+  - First run on a repo outside Botkit itself: [langgraph-demo](https://github.com/kenecu1/langgraph-demo), a LangGraph calculator agent with a human approval step before each tool call
 - [Job orchestration on Kubernetes](https://github.com/uconn-cse-sdp-2027-team13) runs queued jobs as containers (Synchrony senior design)
 - Research on how students learn with ChatGPT using LLM generated physics problems and Tobii eye tracking
 
