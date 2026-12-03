@@ -4,7 +4,7 @@ I'm a Data Science and Engineering student at the University of Connecticut. Rig
 
 ### Now
 
-- [Botkit](https://github.com/kenecu1/botkit) is my main project, a Python orchestrator that keeps AI coding agents honest: Claude Code builds each ticket in isolation, tests decide pass or fail, Codex reviews the diff, and bots can't commit, so nothing ships without me. 
+- [Botkit](https://github.com/kenecu1/botkit) is my main project, a Python harness for AI coding agents: Claude Code builds, tests decide, Codex reviews, and only I can commit. 
   - [langgraph-demo](https://github.com/kenecu1/langgraph-demo): a LangGraph agent with human in the loop approval before every tool call, and the first outside project Botkit was tested on
 - [Job orchestration on Kubernetes](https://github.com/uconn-cse-sdp-2027-team13) runs queued jobs as containers (Synchrony senior design)
 - Research on how students learn with ChatGPT using LLM generated physics problems and Tobii eye tracking
